@@ -1,0 +1,37 @@
+{
+  "business": "Sacred Souls Tattoo Parlor",
+  "vertical": "tattoo",
+  "category": "Tattoo",
+  "city": "Killeen TX",
+  "slug": "sacred-souls-tattoo-parlor",
+  "art_direction": "Slate shop with neon green; street-studio energy",
+  "theme_key": "slate-neon",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#12151A",
+    "paper": "#F2F4F7",
+    "accent": "#39FF14",
+    "secondary": "#FF2E63"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(254) 226-3047",
+    "address": "912 W Veterans Memorial Blvd, Killeen, TX",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
